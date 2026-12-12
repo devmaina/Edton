@@ -44,13 +44,16 @@
           },
           colors: {
             brand: {
-              50: '#ecfdf5',
-              100: '#d1fae5',
-              500: '#10b981',
-              600: '#059669',
-              700: '#047857',
-              800: '#065f46',
-              900: '#064e3b',
+              50: '#fff7ed',
+              100: '#ffedd5',
+              200: '#fed7aa',
+              300: '#fdba74',
+              400: '#fb923c',
+              500: '#f97316',
+              600: '#ea580c',
+              700: '#c2410c',
+              800: '#9a3412',
+              900: '#7c2d12',
             },
             accent: {
               500: '#f59e0b',
@@ -201,11 +204,7 @@
   </script>
 
   <style>
-    /* Subtle grid background & smooth drawer transitions */
-    .bg-subtle-grid {
-      background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
-      background-size: 24px 24px;
-    }
+    /* Smooth drawer transitions and storefront details */
     .glass-panel {
       background: rgba(255, 255, 255, 0.92);
       backdrop-filter: blur(12px);
@@ -235,32 +234,6 @@
     <span id="toast-message">Action completed</span>
   </div>
 
-  <!-- Top Utility Bar: M-Pesa Till & Direct Nairobi Contacts -->
-  <div class="bg-slate-900 text-slate-100 text-xs sm:text-sm py-2.5 px-4 border-b border-slate-800">
-    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
-      <div class="flex items-center gap-2 sm:gap-4 flex-wrap">
-        <span class="inline-flex items-center gap-1.5 font-medium text-brand-400">
-          <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
-          Nairobi Dispatch & Same-Day Print
-        </span>
-        <span class="hidden md:inline text-slate-600">|</span>
-        <button onclick="copyTillNumber()" class="inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-white px-2.5 py-1 rounded-lg border border-slate-700 transition cursor-pointer" title="Click to copy M-Pesa Buy Goods Till">
-          <span class="text-brand-400 font-semibold">M-Pesa Buy Goods:</span>
-          <span class="font-mono font-bold tracking-wider text-amber-400">5085976</span>
-          <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
-        </button>
-      </div>
-      <div class="flex items-center gap-3 sm:gap-5 font-mono text-xs">
-        <a href="tel:+254722303695" class="hover:text-brand-400 transition flex items-center gap-1">
-          <span class="text-brand-400 font-sans font-semibold">Safaricom/WA:</span> 0722303695
-        </a>
-        <a href="tel:+254789955491" class="hover:text-amber-400 transition flex items-center gap-1">
-          <span class="text-slate-400 font-sans">Alt:</span> 0789955491
-        </a>
-      </div>
-    </div>
-  </div>
-
   <!-- Sticky Navigation Header -->
   <header class="sticky top-0 z-40 glass-panel border-b border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
@@ -274,159 +247,61 @@
             Edton Craftworks <span class="text-brand-600">Ltd</span>
           </span>
           <span class="block text-[11px] sm:text-xs text-slate-500 mt-0.5">
-            General Supplies • Branding • Printing • Nairobi
+            Supplies • Print • Branding
           </span>
         </div>
       </a>
 
       <!-- Desktop Navigation -->
       <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600">
-        <a href="#catalog" class="hover:text-brand-600 transition">Catalog & Services</a>
-        <a href="#smartbooks" class="hover:text-brand-600 transition">Smartbooks & Covers</a>
-        <a href="#payment" class="hover:text-brand-600 transition">M-Pesa Till 5085976</a>
-        <a href="#nairobi-areas" class="hover:text-brand-600 transition">Nairobi Delivery</a>
-        <a href="#faq" class="hover:text-brand-600 transition">FAQ</a>
+        <a href="#catalog" class="hover:text-brand-600 transition">Shop</a>
+        <a href="#payment" class="hover:text-brand-600 transition">Payments</a>
+        <a href="#contact" class="hover:text-brand-600 transition">Contact</a>
       </nav>
 
       <!-- Action Buttons -->
       <div class="flex items-center gap-2.5 sm:gap-3">
         <button onclick="openCheckoutDrawer(1)" class="relative inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-sm hover:shadow transition cursor-pointer">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
-          <span>Order Now</span>
+          <span>Basket</span>
           <span id="header-cart-badge" class="hidden bg-amber-400 text-slate-900 font-mono font-bold text-xs px-1.5 py-0.5 rounded-full">0</span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section with Subtle Floating Elements -->
-  <section class="relative overflow-hidden bg-subtle-grid pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-200">
-    <!-- Decorative Soft Gradient Blobs -->
-    <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-200/40 rounded-full blur-3xl pointer-events-none"></div>
-    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-amber-200/30 rounded-full blur-3xl pointer-events-none"></div>
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-        
-        <!-- Left Column: Entity Value Proposition (AIO/GEO Optimized) -->
-        <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm text-xs font-semibold text-slate-700">
-            <span class="w-2 h-2 rounded-full bg-brand-600"></span>
-            Trusted Nairobi General Supplier & Commercial Press
+  <main id="home">
+    <section class="bg-orange-50/70 border-b border-orange-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <div class="max-w-xl">
+          <p class="text-sm font-bold uppercase tracking-[.16em] text-brand-700">Edton Craftworks · Nairobi</p>
+          <h1 class="mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-slate-900">Supplies for work. <span class="text-brand-600">Print that stands out.</span></h1>
+          <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed">Shop stationery and everyday supplies, or request a quote for custom printing and branding.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#catalog" class="inline-flex items-center gap-2 rounded-xl bg-brand-600 px-6 py-3.5 text-sm font-bold text-white hover:bg-brand-700 transition">Shop products <span aria-hidden="true">→</span></a>
+            <a href="https://wa.me/254722303695" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3.5 text-sm font-bold text-slate-800 hover:border-brand-500 transition">Get a quote</a>
           </div>
-
-          <h1 class="text-3xl sm:text-5xl lg:text-[3.25rem] font-extrabold tracking-tight text-slate-900 leading-[1.12]">
-            Supermarket Supplies, <span class="font-serif italic text-brand-700 font-bold">Branding, Printing</span> & Stationery in Nairobi.
-          </h1>
-
-          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
-            <strong>Edton Craftworks Limited</strong> is your single-source partner across Nairobi for wholesale supermarket general supplies, <strong>Smartbooks</strong>, durable book covers, high-impact <strong>flyers, posters, product labels, vinyl stickers</strong>, dignified <strong>eulogies</strong>, and bespoke <strong>event decorations</strong>.
-          </p>
-
-          <!-- Primary CTAs -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
-            <button onclick="openCheckoutDrawer(1)" class="inline-flex items-center justify-center gap-2.5 bg-brand-600 hover:bg-brand-700 text-white font-bold px-6 py-4 rounded-2xl shadow-lg shadow-brand-600/20 transition transform hover:-translate-y-0.5 cursor-pointer text-sm sm:text-base">
-              <span>Start WhatsApp Order</span>
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </button>
-
-            <button onclick="copyTillNumber()" class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-slate-50 text-slate-900 font-semibold px-6 py-4 rounded-2xl border border-slate-300 shadow-sm transition cursor-pointer text-sm sm:text-base">
-              <span class="text-brand-600 font-bold">M-Pesa Till:</span>
-              <span class="font-mono font-extrabold text-base tracking-wide">5085976</span>
-              <span class="text-xs bg-slate-100 text-slate-600 px-2 py-0.5 rounded-md">Copy</span>
-            </button>
-          </div>
-
-          <!-- Direct Contact Strip -->
-          <div class="pt-4 flex flex-wrap items-center gap-4 sm:gap-6 text-xs sm:text-sm text-slate-600">
-            <div class="flex items-center gap-2">
-              <span class="w-8 h-8 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center font-bold">WA</span>
-              <div>
-                <span class="block text-[11px] text-slate-400 uppercase font-semibold">Main Safaricom & WhatsApp</span>
-                <a href="https://wa.me/254722303695" target="_blank" rel="noopener" class="font-mono font-bold text-slate-900 hover:text-brand-600">0722303695</a>
-              </div>
-            </div>
-            <div class="flex items-center gap-2">
-              <span class="w-8 h-8 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center font-bold">TEL</span>
-              <div>
-                <span class="block text-[11px] text-slate-400 uppercase font-semibold">Direct Line 2</span>
-                <a href="tel:+254789955491" class="font-mono font-bold text-slate-900 hover:text-amber-600">0789955491</a>
-              </div>
-            </div>
-          </div>
+          <div class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-600"><span>✓ Nairobi delivery</span><span>✓ M-Pesa accepted</span><span>✓ Custom orders</span></div>
         </div>
-
-        <!-- Right Column: Interactive Quick-Order Card with Subtle Floating Badges -->
-        <div class="lg:col-span-5 relative">
-          <!-- Floating Badge Top-Right -->
-          <div class="hidden sm:flex animate-float-slow absolute -top-5 -right-3 z-10 bg-white border border-slate-200 shadow-xl rounded-2xl px-4 py-2.5 items-center gap-2.5">
-            <div class="w-8 h-8 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center font-bold text-sm">★</div>
-            <div>
-              <p class="text-xs font-bold text-slate-900">Same-Day Nairobi Print</p>
-              <p class="text-[11px] text-slate-500">Eulogies, Flyers & Labels</p>
-            </div>
-          </div>
-
-          <!-- Quick Interactive Order Card -->
-          <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-200/90 relative">
-            <div class="flex items-center justify-between mb-4">
-              <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Instant Nairobi Quote</span>
-                <h2 class="text-xl font-bold text-slate-900">Quick Order Builder</h2>
-              </div>
-              <span class="font-mono text-xs bg-brand-50 text-brand-700 px-2.5 py-1 rounded-lg font-semibold">Till: 5085976</span>
-            </div>
-
-            <p class="text-xs sm:text-sm text-slate-500 mb-5">
-              Tap items below to pre-fill your order, or type custom quantities and checkout straight to WhatsApp.
-            </p>
-
-            <!-- Quick Preset Pills -->
-            <div class="flex flex-wrap gap-2 mb-5">
-              <button type="button" onclick="quickAddItem('Smartbooks & Book Covers (Assorted Pack)')" class="text-xs bg-slate-100 hover:bg-brand-50 hover:text-brand-700 text-slate-700 font-medium px-3 py-1.5 rounded-xl border border-slate-200 transition cursor-pointer">+ Smartbooks & Covers</button>
-              <button type="button" onclick="quickAddItem('Supermarket General Supplies Bundle')" class="text-xs bg-slate-100 hover:bg-brand-50 hover:text-brand-700 text-slate-700 font-medium px-3 py-1.5 rounded-xl border border-slate-200 transition cursor-pointer">+ Supermarket Supplies</button>
-              <button type="button" onclick="quickAddItem('Custom Product Labels & Vinyl Stickers')" class="text-xs bg-slate-100 hover:bg-brand-50 hover:text-brand-700 text-slate-700 font-medium px-3 py-1.5 rounded-xl border border-slate-200 transition cursor-pointer">+ Labels & Stickers</button>
-              <button type="button" onclick="quickAddItem('Flyers & Promotional Posters Print')" class="text-xs bg-slate-100 hover:bg-brand-50 hover:text-brand-700 text-slate-700 font-medium px-3 py-1.5 rounded-xl border border-slate-200 transition cursor-pointer">+ Flyers & Posters</button>
-              <button type="button" onclick="quickAddItem('Funeral Eulogy Booklet Printing')" class="text-xs bg-slate-100 hover:bg-brand-50 hover:text-brand-700 text-slate-700 font-medium px-3 py-1.5 rounded-xl border border-slate-200 transition cursor-pointer">+ Eulogies</button>
-              <button type="button" onclick="quickAddItem('Event & Corporate Decorations')" class="text-xs bg-slate-100 hover:bg-brand-50 hover:text-brand-700 text-slate-700 font-medium px-3 py-1.5 rounded-xl border border-slate-200 transition cursor-pointer">+ Decorations</button>
-            </div>
-
-            <div class="space-y-3">
-              <label for="hero-quick-order" class="block text-xs font-semibold text-slate-700">Your Order List / Print Specs</label>
-              <textarea id="hero-quick-order" rows="3" placeholder="e.g., 50 Smartbooks A4, 200 waterproof product labels, 100 flyers, or supermarket stationery restock..." class="w-full rounded-2xl border border-slate-300 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500"></textarea>
-              
-              <button type="button" onclick="transferHeroOrderToDrawer()" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3.5 px-5 rounded-2xl transition flex items-center justify-center gap-2 cursor-pointer text-sm">
-                <span>Proceed to Nested WhatsApp Checkout</span>
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-              </button>
-            </div>
-          </div>
-
-          <!-- Floating Badge Bottom-Left -->
-          <div class="hidden sm:flex animate-float-slow absolute -bottom-5 -left-4 z-10 bg-slate-900 text-white shadow-xl rounded-2xl px-4 py-2.5 items-center gap-2.5" style="animation-delay: 1.5s;">
-            <span class="w-2.5 h-2.5 rounded-full bg-brand-400"></span>
-            <p class="text-xs font-medium">Lipa na M-Pesa Buy Goods: <span class="font-mono font-bold text-amber-400">5085976</span></p>
-          </div>
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1200&q=85" alt="Notebooks and stationery available from Edton Craftworks" class="h-72 sm:h-96 lg:h-[430px] w-full rounded-3xl object-cover shadow-xl" />
+          <div class="absolute bottom-4 left-4 rounded-2xl bg-white/95 px-4 py-3 shadow-lg backdrop-blur"><p class="text-sm font-bold text-slate-900">Your one-stop shop</p><p class="mt-0.5 text-xs text-slate-600">Stationery · Supplies · Printing</p></div>
         </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
   <!-- Categorized Product & Service Catalog -->
   <section id="catalog" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
       <div>
-        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Complete Nairobi Supply & Print Hub</span>
-        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-1">Our Products & Services</h2>
-        <p class="text-sm sm:text-base text-slate-600 mt-2 max-w-2xl">
-          Browse our four core divisions. Click <strong>"Add to Order"</strong> on any item to build your order list and checkout seamlessly via WhatsApp.
-        </p>
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Edton Craftworks</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-1">Shop supplies & services</h2>
+        <p class="text-sm text-slate-600 mt-2">Add items to your order and request a WhatsApp quote.</p>
       </div>
 
       <!-- Category Filter Tabs -->
       <div class="flex flex-wrap gap-2" id="category-filters">
-        <button onclick="filterCatalog('all')" data-cat="all" class="cat-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-900 text-white transition cursor-pointer">All Offerings</button>
+        <button onclick="filterCatalog('all')" data-cat="all" class="cat-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-brand-600 text-white transition cursor-pointer">All items</button>
         <button onclick="filterCatalog('supermarket')" data-cat="supermarket" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-500 transition cursor-pointer">Supermarket Supplies</button>
         <button onclick="filterCatalog('stationery')" data-cat="stationery" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-500 transition cursor-pointer">Stationery & Smartbooks</button>
         <button onclick="filterCatalog('branding')" data-cat="branding" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-500 transition cursor-pointer">Branding, Labels & Print</button>
@@ -616,112 +491,19 @@
     </div>
   </section>
 
-  <!-- M-Pesa Buy Goods Payment Highlight Section -->
-  <section id="payment" class="py-14 bg-slate-900 text-white border-y border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-gradient-to-br from-slate-800 to-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-700/80 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <div class="lg:col-span-7 space-y-4">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/20 text-brand-300 text-xs font-bold border border-brand-500/30">
-            Official Lipa na M-Pesa Merchant
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
-            Fast, Zero-Hassle Payments via <span class="text-brand-400">M-Pesa Buy Goods</span>
-          </h2>
-          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-            Settle deposits or full order payments directly through Safaricom M-Pesa Buy Goods and Services. Copy our Till Number below and paste your M-Pesa confirmation code inside the WhatsApp checkout form.
-          </p>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-xs">
-            <div class="bg-slate-950/60 p-3.5 rounded-2xl border border-slate-800">
-              <span class="text-brand-400 font-bold block mb-1">Step 1</span>
-              Go to M-Pesa &rarr; <strong>Lipa na M-Pesa</strong> &rarr; <strong>Buy Goods & Services</strong>
-            </div>
-            <div class="bg-slate-950/60 p-3.5 rounded-2xl border border-slate-800">
-              <span class="text-amber-400 font-bold block mb-1">Step 2</span>
-              Enter Till Number <strong class="font-mono text-white">5085976</strong> & Amount
-            </div>
-            <div class="bg-slate-950/60 p-3.5 rounded-2xl border border-slate-800">
-              <span class="text-brand-400 font-bold block mb-1">Step 3</span>
-              Confirm <strong>Edton Craftworks</strong> & share details on WhatsApp
-            </div>
-          </div>
-        </div>
-
-        <div class="lg:col-span-5 flex flex-col items-center justify-center bg-slate-950/80 rounded-3xl p-6 sm:p-8 border border-slate-800 text-center">
-          <span class="text-xs uppercase tracking-widest text-slate-400 font-semibold">M-Pesa Buy Goods Till</span>
-          <div class="my-3 font-mono text-4xl sm:text-5xl font-extrabold tracking-widest text-amber-400">
-            5085976
-          </div>
-          <p class="text-xs text-slate-400 mb-5">Edton Craftworks Limited • Nairobi, Kenya</p>
-          <div class="flex flex-wrap justify-center gap-3 w-full">
-            <button onclick="copyTillNumber()" class="flex-1 min-w-[140px] bg-brand-600 hover:bg-brand-500 text-white font-bold py-3 px-4 rounded-xl transition cursor-pointer text-sm">
-              Copy Till 5085976
-            </button>
-            <button onclick="openCheckoutDrawer(1)" class="flex-1 min-w-[140px] bg-white hover:bg-slate-100 text-slate-900 font-bold py-3 px-4 rounded-xl transition cursor-pointer text-sm">
-              Order & Checkout
-            </button>
-          </div>
-        </div>
-      </div>
+  <section id="payment" class="bg-brand-700 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-5">
+      <div><p class="text-sm font-semibold text-orange-100">Pay with M-Pesa Buy Goods</p><p class="mt-1 font-mono text-3xl font-extrabold tracking-wider">5085976</p></div>
+      <div class="flex flex-wrap gap-3"><button onclick="copyTillNumber()" class="rounded-xl bg-white px-5 py-3 text-sm font-bold text-brand-800 hover:bg-orange-50 transition cursor-pointer">Copy till number</button><button onclick="openCheckoutDrawer(1)" class="rounded-xl bg-slate-900 px-5 py-3 text-sm font-bold text-white hover:bg-slate-800 transition cursor-pointer">Place an order</button></div>
     </div>
   </section>
 
-  <!-- Nairobi Service Coverage & AIO/GEO Entity Facts -->
-  <section id="nairobi-areas" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-5 space-y-4">
-        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Nairobi & Nationwide Dispatch</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Serving Supermarkets, Schools & Businesses Across Nairobi</h2>
-        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-          Whether you are restocking a mini-mart in <strong>Komarocks or Eastlands</strong>, ordering branded labels in <strong>Industrial Area</strong>, or printing corporate flyers in <strong>Nairobi CBD & Westlands</strong>, Edton Craftworks Limited delivers on time.
-        </p>
-        <div class="flex flex-wrap gap-2 pt-2">
-          <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700">Nairobi CBD</span>
-          <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700">Komarocks & Kayole</span>
-          <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700">Eastlands & Donholm</span>
-          <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700">Industrial Area</span>
-          <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700">Westlands & Kilimani</span>
-          <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700">Thika Road & Ruiru</span>
-          <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700">Mombasa Road & Syokimau</span>
-          <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700">Countrywide Parcel Delivery</span>
-        </div>
-      </div>
-
-      <!-- AIO / GEO Structured FAQ Accordion -->
-      <div id="faq" class="lg:col-span-7 space-y-3">
-        <h3 class="text-lg font-bold text-slate-900 mb-3">Frequently Asked Questions</h3>
-        
-        <details class="group bg-white rounded-2xl border border-slate-200 p-5" open>
-          <summary class="flex items-center justify-between font-bold text-slate-900 cursor-pointer list-none text-sm sm:text-base">
-            <span>What items can I order from Edton Craftworks Limited?</span>
-            <span class="text-brand-600 font-mono text-lg group-open:rotate-45 transition">+</span>
-          </summary>
-          <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed">
-            We supply wholesale and retail supermarket general goods, school and office stationery, Smartbooks, PVC & khaki book covers, corporate branding, digital/offset printing (flyers, posters, product labels, vinyl stickers), funeral eulogies, and event decorations.
-          </p>
-        </details>
-
-        <details class="group bg-white rounded-2xl border border-slate-200 p-5">
-          <summary class="flex items-center justify-between font-bold text-slate-900 cursor-pointer list-none text-sm sm:text-base">
-            <span>What are your official phone numbers and WhatsApp contact?</span>
-            <span class="text-brand-600 font-mono text-lg group-open:rotate-45 transition">+</span>
-          </summary>
-          <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed">
-            Our main Safaricom & WhatsApp number is <strong>0722303695</strong> (+254722303695), and our alternative direct line is <strong>0789955491</strong>.
-          </p>
-        </details>
-
-        <details class="group bg-white rounded-2xl border border-slate-200 p-5">
-          <summary class="flex items-center justify-between font-bold text-slate-900 cursor-pointer list-none text-sm sm:text-base">
-            <span>Do you offer same-day printing for eulogies, stickers, and flyers in Nairobi?</span>
-            <span class="text-brand-600 font-mono text-lg group-open:rotate-45 transition">+</span>
-          </summary>
-          <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed">
-            Yes! Submit your artwork or order specifications via our WhatsApp Checkout Form, and our Nairobi print team prioritizes urgent eulogies, flyers, posters, and product labels for same-day pickup or rider delivery.
-          </p>
-        </details>
-      </div>
-    </div>
+  <section id="nairobi-areas" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <div><h2 class="text-xl font-bold text-slate-900">Serving Nairobi and beyond</h2><p class="mt-1 text-sm text-slate-600">Delivery and collection available. Contact us to confirm your area.</p></div>
+    <a href="tel:+254722303695" class="font-semibold text-brand-700 hover:text-brand-800">0722 303 695 <span aria-hidden="true">→</span></a>
   </section>
+
+  </main>
 
   <!-- Footer -->
   <footer class="bg-white border-t border-slate-200 pt-12 pb-28 sm:pb-16">
@@ -729,7 +511,7 @@
       <div>
         <span class="font-bold text-lg text-slate-900">Edton Craftworks Limited</span>
         <p class="text-xs sm:text-sm text-slate-500 mt-1">
-          Supermarket General Supplies • Stationery & Smartbooks • Branding & Printing • Eulogies & Decorations • Nairobi, Kenya.
+          Supplies, stationery, printing and branding in Nairobi.
         </p>
       </div>
       <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm">
@@ -1017,10 +799,10 @@
       buttons.forEach(btn => {
         if (btn.dataset.cat === category) {
           btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
-          btn.classList.add('bg-slate-900', 'text-white');
+          btn.classList.add('bg-brand-600', 'text-white');
         } else {
           btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
-          btn.classList.remove('bg-slate-900', 'text-white');
+          btn.classList.remove('bg-brand-600', 'text-white');
         }
       });
 
@@ -1041,26 +823,6 @@
       }
       syncCartUI();
       showToast(`Added "${itemName}" to your order`);
-    }
-
-    // Quick Add from Hero Card
-    function quickAddItem(itemName) {
-      const heroBox = document.getElementById('hero-quick-order');
-      const currentVal = heroBox.value.trim();
-      if (!currentVal.includes(itemName)) {
-        heroBox.value = currentVal ? `${currentVal}\n- ${itemName}` : `- ${itemName}`;
-      }
-      addToOrder(itemName);
-    }
-
-    // Transfer Hero Input to Nested Drawer
-    function transferHeroOrderToDrawer() {
-      const heroText = document.getElementById('hero-quick-order').value.trim();
-      const drawerText = document.getElementById('order-details');
-      if (heroText && !drawerText.value.includes(heroText)) {
-        drawerText.value = drawerText.value ? `${drawerText.value}\n${heroText}` : heroText;
-      }
-      openCheckoutDrawer(1);
     }
 
     // Remove Single Item from Cart

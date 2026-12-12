@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en-KE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edton Craftworks Limited | General Suppliers, Printing & Branding in Nairobi</title>
+  <meta name="description" content="Edton Craftworks Limited is a Nairobi, Kenya general supplier offering stationery, office supplies, printing, branding, decorations, eulogies, flyers, posters, labels, stickers and smart book covers. Order on WhatsApp.">
+  <meta name="keywords" content="general suppliers Nairobi, stationery suppliers Nairobi Kenya, printing services Nairobi, branding Nairobi, stickers and labels Nairobi, poster printing Nairobi, flyer printing Kenya, eulogy printing Nairobi, decorations Nairobi, smart book covers Kenya, office supplies Nairobi">
+  <meta name="author" content="Edton Craftworks Limited">
+  <meta name="robots" content="index,follow">
+  <meta name="geo.region" content="KE-30">
+  <meta name="geo.placename" content="Nairobi, Kenya">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Edton Craftworks Limited | Supplies, Printing & Branding">
+  <meta property="og:description" content="Your one-stop partner for stationery, general supplies, printing, branding and creative products in Nairobi, Kenya.">
+  <meta property="og:locale" content="en_KE">
+  <meta name="theme-color" content="#102b25">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      fontFamily: { sans: ['DM Sans','sans-serif'], display: ['Manrope','sans-serif'] },
+      colors: { forest: '#102b25', leaf: '#c6f36b', paper: '#f7f7f2', ink: '#17231f' }
+    }}}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"Edton Craftworks Limited",
+    "description":"General supplier in Nairobi, Kenya providing stationery, office supplies, printing, branding, decorations, eulogies, flyers, posters, labels, stickers and smart book covers.",
+    "telephone":"+254789955491",
+    "areaServed":{"@type":"City","name":"Nairobi"},
+    "address":{"@type":"PostalAddress","addressLocality":"Nairobi","addressCountry":"KE"},
+    "contactPoint":[
+      {"@type":"ContactPoint","telephone":"+254789955491","contactType":"sales"},
+      {"@type":"ContactPoint","telephone":"+254722303695","contactType":"WhatsApp"}
+    ],
+    "paymentAccepted":"M-Pesa Buy Goods",
+    "currenciesAccepted":"KES"
+  }
+  </script>
+  <style>
+    html { scroll-behavior:smooth; }
+    body { font-family:'DM Sans',sans-serif; }
+    .display { font-family:'Manrope',sans-serif; }
+    .hero-pattern { background-image:radial-gradient(rgba(198,243,107,.15) 1px,transparent 1px);background-size:22px 22px; }
+    .float-shadow { box-shadow:0 16px 50px rgba(16,43,37,.2); }
+    .field { width:100%;border:1px solid #dce2dc;border-radius:12px;padding:13px 14px;background:#fff;outline:none; }
+    .field:focus { border-color:#668e38;box-shadow:0 0 0 3px rgba(198,243,107,.3); }
+    .product-card img { transition:transform .5s ease; }
+    .product-card:hover img { transform:scale(1.04); }
+  </style>
+</head>
+<body class="bg-paper text-ink antialiased">
+  <div class="bg-forest text-white text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto px-5 py-2 flex flex-wrap items-center justify-between gap-2">
+      <p>Nairobi, Kenya · Reliable supplies, thoughtful print and creative finishing</p>
+      <p>Call <a class="font-bold underline underline-offset-2" href="tel:+254789955491">0789 955 491</a></p>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur border-b border-black/5">
+    <nav class="max-w-7xl mx-auto px-5 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3" aria-label="Edton Craftworks home">
+        <span class="w-11 h-11 rounded-xl bg-forest text-leaf grid place-items-center display font-extrabold text-xl">E</span>
+        <span><span class="block display font-extrabold tracking-tight text-lg leading-5">EDTON</span><span class="block text-[10px] tracking-[.23em] font-bold text-stone-500">CRAFTWORKS LIMITED</span></span>
+      </a>
+      <div class="hidden lg:flex items-center gap-8 text-sm font-semibold">
+        <a class="hover:text-green-700" href="#services">What we do</a>
+        <a class="hover:text-green-700" href="#products">Products</a>
+        <a class="hover:text-green-700" href="#about">About us</a>
+        <a class="hover:text-green-700" href="#contact">Contact</a>
+      </div>
+      <a href="#order" class="bg-forest text-white rounded-full px-5 py-3 text-sm font-bold hover:bg-green-900">Place an order ↗</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="relative overflow-hidden bg-forest text-white">
+      <div class="absolute inset-0 hero-pattern"></div>
+      <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full border border-white/10"></div>
+      <div class="absolute right-20 bottom-[-190px] w-96 h-96 rounded-full border border-white/10"></div>
+      <div class="relative max-w-7xl mx-auto px-5 py-20 lg:py-28 grid lg:grid-cols-[1.05fr_.95fr] gap-12 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-xs font-semibold text-leaf mb-7"><span class="w-2 h-2 rounded-full bg-leaf"></span> YOUR NAIROBI SUPPLY & CREATIVE PARTNER</div>
+          <h1 class="display text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.08] tracking-tight max-w-2xl">Everything your work needs. <span class="text-leaf">Made to stand out.</span></h1>
+          <p class="mt-6 text-white/75 text-lg leading-8 max-w-xl">From everyday stationery and general supplies to professional printing, branding and event finishing — Edton Craftworks makes it easier to get the details right.</p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="#order" class="bg-leaf text-forest rounded-full px-7 py-4 font-extrabold hover:bg-white transition">Request a quote <span class="ml-2">↗</span></a>
+            <a href="#services" class="border border-white/30 rounded-full px-7 py-4 font-bold hover:bg-white/10">Explore services</a>
+          </div>
+          <div class="mt-12 flex flex-wrap gap-x-8 gap-y-3 text-sm text-white/70">
+            <span>✓ General supplies</span><span>✓ Print & branding</span><span>✓ Custom orders</span>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="absolute -inset-4 rounded-[2rem] border border-white/15 rotate-3"></div>
+          <img class="relative w-full h-[420px] sm:h-[500px] object-cover rounded-[1.6rem] shadow-2xl" src="https://images.unsplash.com/photo-1455390582262-044c также?auto=format&fit=crop&w=1200&q=85" alt="Creative workspace with stationery and printed materials" onerror="this.src='https://images.unsplash.com/photo-1455390582262-044c0944?auto=format&fit=crop&w=1200&q=80'">
+          <div class="absolute -bottom-6 -left-5 sm:left-[-35px] bg-leaf text-forest p-5 rounded-2xl shadow-xl max-w-[220px]">
+            <p class="display text-3xl font-extrabold">One stop.</p><p class="text-sm font-semibold mt-1">Supplies, print, branding & finishing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-5 py-16 grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="bg-white rounded-2xl p-5 border border-black/5"><p class="display font-extrabold text-2xl">01</p><p class="text-sm text-stone-500 mt-1">General supplies</p></div>
+      <div class="bg-white rounded-2xl p-5 border border-black/5"><p class="display font-extrabold text-2xl">02</p><p class="text-sm text-stone-500 mt-1">Stationery & office</p></div>
+      <div class="bg-white rounded-2xl p-5 border border-black/5"><p class="display font-extrabold text-2xl">03</p><p class="text-sm text-stone-500 mt-1">Printing & branding</p></div>
+      <div class="bg-white rounded-2xl p-5 border border-black/5"><p class="display font-extrabold text-2xl">04</p><p class="text-sm text-stone-500 mt-1">Events & decorations</p></div>
+    </section>
+
+    <section id="services" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-5">
+        <div class="max-w-2xl mb-12"><p class="text-xs tracking-[.2em] font-extrabold text-green-800">WHAT WE DO</p><h2 class="display text-3xl sm:text-4xl font-extrabold mt-3">Practical solutions, finished with care.</h2><p class="text-stone-500 mt-4 leading-7">A dependable general supplier and creative production partner for businesses, schools, organisations, families and individuals in Nairobi.</p></div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <article class="rounded-2xl bg-paper p-7"><div class="text-3xl">📚</div><h3 class="display font-extrabold text-xl mt-5">Stationery & office supplies</h3><p class="text-stone-600 text-sm leading-6 mt-3">Books, pens, files, paper, office essentials, school stationery and everyday workplace supplies.</p></article>
+          <article class="rounded-2xl bg-paper p-7"><div class="text-3xl">🖨️</div><h3 class="display font-extrabold text-xl mt-5">Printing & publishing</h3><p class="text-stone-600 text-sm leading-6 mt-3">Flyers, posters, business documents, brochures, eulogies, programmes and custom print jobs.</p></article>
+          <article class="rounded-2xl bg-paper p-7"><div class="text-3xl">✳️</div><h3 class="display font-extrabold text-xl mt-5">Branding & merchandise</h3><p class="text-stone-600 text-sm leading-6 mt-3">Business branding, promotional materials, branded stationery, labels, stickers and packaging.</p></article>
+          <article class="rounded-2xl bg-paper p-7"><div class="text-3xl">🎉</div><h3 class="display font-extrabold text-xl mt-5">Decorations & events</h3><p class="text-stone-600 text-sm leading-6 mt-3">Event decorations, celebration details, custom signage and coordinated event print materials.</p></article>
+          <article class="rounded-2xl bg-paper p-7"><div class="text-3xl">🏷️</div><h3 class="display font-extrabold text-xl mt-5">Labels, stickers & signage</h3><p class="text-stone-600 text-sm leading-6 mt-3">Product labels, custom stickers, name labels, promotional posters and display graphics.</p></article>
+          <article class="rounded-2xl bg-paper p-7"><div class="text-3xl">📦</div><h3 class="display font-extrabold text-xl mt-5">General supply & sourcing</h3><p class="text-stone-600 text-sm leading-6 mt-3">Tell us what your organisation or project needs. We can help source a range of related products.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="max-w-7xl mx-auto px-5 py-20">
+      <div class="flex flex-wrap justify-between items-end gap-5 mb-10"><div><p class="text-xs tracking-[.2em] font-extrabold text-green-800">PRODUCT RANGE</p><h2 class="display text-3xl sm:text-4xl font-extrabold mt-3">More than the essentials.</h2></div><a href="#order" class="font-bold text-sm underline underline-offset-4">Ask about a product ↗</a></div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <article class="product-card bg-white rounded-2xl overflow-hidden border border-black/5"><div class="h-48 overflow-hidden"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=700&q=80" alt="Notebooks and stationery" loading="lazy"></div><div class="p-5"><h3 class="font-extrabold">Books & stationery</h3><p class="text-sm text-stone-500 mt-2">Exercise books, notebooks, pens, files and school supplies.</p></div></article>
+        <article class="product-card bg-white rounded-2xl overflow-hidden border border-black/5"><div class="h-48 overflow-hidden"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=700&q=80" alt="Printed paper and flyers" loading="lazy"></div><div class="p-5"><h3 class="font-extrabold">Flyers & posters</h3><p class="text-sm text-stone-500 mt-2">Promotional prints, notices, menus and event posters.</p></div></article>
+        <article class="product-card bg-white rounded-2xl overflow-hidden border border-black/5"><div class="h-48 overflow-hidden"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1634942536790-253d6f7c1c0b?auto=format&fit=crop&w=700&q=80" alt="Custom labels and packaging" loading="lazy"></div><div class="p-5"><h3 class="font-extrabold">Labels & stickers</h3><p class="text-sm text-stone-500 mt-2">Product labels, branding stickers and custom-cut designs.</p></div></article>
+        <article class="product-card bg-white rounded-2xl overflow-hidden border border-black/5"><div class="h-48 overflow-hidden"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80" alt="Creative art and craft materials" loading="lazy"></div><div class="p-5"><h3 class="font-extrabold">Covers & creative items</h3><p class="text-sm text-stone-500 mt-2">Smart book covers, presentation covers, craft and decoration supplies.</p></div></article>
+      </div>
+      <p class="text-sm text-stone-500 mt-6">Also enquire about business cards, brochures, certificates, invitations, calendars, stamps, packaging, banners, receipt books and other related products.</p>
+    </section>
+
+    <section id="about" class="bg-[#e9eee5] py-20">
+      <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12 items-center">
+        <div><p class="text-xs tracking-[.2em] font-extrabold text-green-800">WHY E DTON CRAFTWORKS</p><h2 class="display text-3xl sm:text-4xl font-extrabold mt-3">A capable partner for the small details and big requirements.</h2><p class="text-stone-600 leading-7 mt-5">Edton Craftworks Limited brings general supply, stationery, printing and creative services together under one roof. Whether you are restocking an office, preparing school materials, promoting a business or planning an event, we make it simple to request what you need.</p><div class="grid sm:grid-cols-2 gap-4 mt-8"><p class="font-bold">✓ Convenient ordering</p><p class="font-bold">✓ Customised requests</p><p class="font-bold">✓ Business & personal orders</p><p class="font-bold">✓ Nairobi, Kenya</p></div></div>
+        <div class="rounded-3xl overflow-hidden h-[380px]"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=1200&q=85" alt="Creative team preparing design and print work" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section id="order" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-[.8fr_1.2fr] gap-12">
+        <div>
+          <p class="text-xs tracking-[.2em] font-extrabold text-green-800">LET'S GET IT DONE</p>
+          <h2 class="display text-3xl sm:text-4xl font-extrabold mt-3">Tell us what you need.</h2>
+          <p class="text-stone-500 leading-7 mt-5">Complete the order request and continue to WhatsApp. Our team can confirm availability, specifications, pricing and delivery or collection arrangements.</p>
+          <div class="mt-8 space-y-5">
+            <div><p class="text-xs uppercase tracking-widest text-stone-400 font-bold">Sales & enquiries</p><a class="font-extrabold text-lg" href="tel:+254789955491">0789 955 491</a></div>
+            <div><p class="text-xs uppercase tracking-widest text-stone-400 font-bold">WhatsApp</p><a class="font-extrabold text-lg" href="https://wa.me/254722303695" target="_blank" rel="noopener">0722 303 695 ↗</a></div>
+            <div class="rounded-2xl bg-forest text-white p-6"><p class="text-xs uppercase tracking-widest text-leaf font-bold">M-Pesa payment</p><p class="display text-2xl font-extrabold mt-2">Buy Goods</p><p class="text-white/70 text-sm mt-1">Till number</p><p class="display text-3xl font-extrabold text-leaf tracking-wider mt-1">5085976</p><p class="text-xs text-white/60 mt-3">Please confirm your order and payment details with Edton Craftworks before making payment.</p></div>
+          </div>
+        </div>
+
+        <form id="orderForm" class="bg-paper rounded-3xl p-6 sm:p-9 border border-black/5 shadow-sm">
+          <div class="flex items-center justify-between gap-3 mb-7"><div><p class="text-xs font-extrabold tracking-widest text-green-800">ORDER REQUEST</p><h3 class="display text-2xl font-extrabold mt-1">Your details</h3></div><span class="text-xs text-stone-400">All fields required</span></div>
+          <fieldset class="space-y-4">
+            <legend class="font-bold text-sm mb-3">1. Contact information</legend>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <label class="text-sm font-semibold">Full name<input class="field mt-2" name="name" autocomplete="name" required placeholder="Your name"></label>
+              <label class="text-sm font-semibold">Email address<input class="field mt-2" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+            </div>
+            <label class="block text-sm font-semibold">Phone number<input class="field mt-2" name="phone" type="tel" autocomplete="tel" required placeholder="+254 7XX XXX XXX"></label>
+          </fieldset>
+          <div class="h-px bg-stone-200 my-7"></div>
+          <fieldset class="space-y-4">
+            <legend class="font-bold text-sm mb-3">2. Order information</legend>
+            <label class="block text-sm font-semibold">What are you enquiring about?
+              <select class="field mt-2" name="category" required>
+                <option value="">Choose a category</option><option>Stationery & office supplies</option><option>General supplies</option><option>Printing — flyers, posters, eulogies</option><option>Branding & promotional materials</option><option>Labels & stickers</option><option>Decorations & events</option><option>Smart book covers & related products</option><option>Other / custom request</option>
+              </select>
+            </label>
+            <label class="block text-sm font-semibold">Describe your order<textarea class="field mt-2 min-h-32" name="order" required placeholder="Product, size, quantity, design/branding details, preferred deadline..."></textarea></label>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <label class="text-sm font-semibold">Quantity (if known)<input class="field mt-2" name="quantity" placeholder="e.g. 100 pieces"></label>
+              <label class="text-sm font-semibold">Preferred date<input class="field mt-2" name="date" type="date"></label>
+            </div>
+            <label class="block text-sm font-semibold">Delivery / collection area<input class="field mt-2" name="location" placeholder="e.g. Westlands, Nairobi"></label>
+          </fieldset>
+          <label class="flex gap-3 items-start text-xs text-stone-500 mt-6"><input type="checkbox" required class="mt-0.5 accent-green-800"><span>I agree that Edton Craftworks Limited may use these details to respond to this order enquiry.</span></label>
+          <button type="submit" class="w-full mt-6 bg-forest text-white rounded-full py-4 font-extrabold hover:bg-green-900 transition">Continue to WhatsApp <span class="ml-2">↗</span></button>
+          <p id="formMessage" class="text-xs text-stone-500 mt-4 text-center" aria-live="polite">Your order details will be formatted into a WhatsApp message for confirmation.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-forest text-white">
+    <div class="max-w-7xl mx-auto px-5 py-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div class="lg:col-span-2"><div class="display text-2xl font-extrabold">EDTON CRAFTWORKS</div><p class="text-white/60 text-sm mt-4 max-w-sm leading-6">General suppliers, stationery, printing, branding and decorations in Nairobi, Kenya. Let's make your next project happen.</p></div>
+      <div><p class="font-bold mb-4">Explore</p><div class="space-y-2 text-sm text-white/65"><a class="block hover:text-leaf" href="#services">Services</a><a class="block hover:text-leaf" href="#products">Products</a><a class="block hover:text-leaf" href="#order">Place an order</a></div></div>
+      <div><p class="font-bold mb-4">Get in touch</p><div class="space-y-2 text-sm text-white/65"><a class="block hover:text-leaf" href="tel:+254789955491">0789 955 491 — Call</a><a class="block hover:text-leaf" href="https://wa.me/254722303695" target="_blank" rel="noopener">0722 303 695 — WhatsApp</a><p>Nairobi, Kenya</p><p>Buy Goods Till: 5085976</p></div></div>
+    </div>
+    <div class="border-t border-white/10 max-w-7xl mx-auto px-5 py-5 flex flex-wrap justify-between gap-2 text-xs text-white/45"><p>© <span id="year"></span> Edton Craftworks Limited. All rights reserved.</p><p>Supplies · Print · Branding · Creative</p></div>
+  </footer>
+
+  <a href="https://wa.me/254722303695?text=Hello%20Edton%20Craftworks%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Chat with Edton Craftworks on WhatsApp" class="fixed bottom-5 right-5 z-50 rounded-full bg-[#20c767] text-white px-5 py-4 font-extrabold float-shadow flex items-center gap-2 hover:scale-105 transition"><span class="text-xl">◉</span><span class="hidden sm:inline">Chat on WhatsApp</span><span class="sm:hidden">WhatsApp</span></a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('orderForm').addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (!this.reportValidity()) return;
+      const data = new FormData(this);
+      const fields = [
+        'Hello Edton Craftworks Limited, I would like to request a quote/order.',
+        '',
+        '*CUSTOMER DETAILS*',
+        `Name: ${data.get('name')}`,
+        `Email: ${data.get('email')}`,
+        `Phone: ${data.get('phone')}`,
+        '',
+        '*ORDER DETAILS*',
+        `Category: ${data.get('category')}`,
+        `Order: ${data.get('order')}`,
+        `Quantity: ${data.get('quantity') || 'Not specified'}`,
+        `Preferred date: ${data.get('date') || 'Flexible'}`,
+        `Location: ${data.get('location') || 'Not specified'}`,
+        '',
+        'Please confirm availability, pricing and next steps. Thank you.'
+      ];
+      document.getElementById('formMessage').textContent = 'Opening WhatsApp with your order details...';
+      const url = 'https://wa.me/254722303695?text=' + encodeURIComponent(fields.join('\n'));
+      window.open(url, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
